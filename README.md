@@ -46,15 +46,15 @@ Cybersecurity & Cloud Computing student (GPA 93.4/100, ranked **2nd in cohort**)
 - Deployed on a DMZ-based **AWS** infrastructure with **Docker** containerization.
 
 ### 📝 [HTB Machine Writeups](https://github.com/7anF/HTB-Writeups) — Security Research & Documentation
-- Full attack-chain writeups for retired Hack The Box machines: vulnerability analysis and exploitation methodology.
-- **Authority** (AD): Ansible Vault abuse, LDAP relay, ADCS ESC1, Kerberos privilege escalation.
-- **Certified** (AD): BloodHound ACL chain abuse, shadow credentials, ADCS ESC9 domain compromise.
+- Full attack-chain writeups for Hack The Box machines: vulnerability analysis and exploitation methodology.
+- **Checkpoint** (Windows Server 2025 / AD): BloodHound ACL abuse (GenericWrite), AD Recycle Bin object restoration, VSIX supply-chain foothold, **BadSuccessor** dMSA abuse (CVE-2025-53779) via SharpSuccessor/Rubeus, Pass-the-Hash, and Volatility memory hashdump to Domain Admin.
+- **Paperwork** (Linux): LPD OS command injection, PJL directory traversal for arbitrary file read/write, SSH key injection, and privilege escalation via an SCM_RIGHTS file-descriptor leak exposing admin credentials.
 
 ---
 
 ## 🏆 Honors & Achievements
 
-- 🥇 **Top 2 in Jordan** on Hack The Box
+- 🥇 **Top 3 in Jordan** on Hack The Box
 - 🥈 **Ranked 2nd in cohort** — Applied Science Private University
 - 🎖️ **Certificate of Excellence** — National Cyber Security Centre (2026)
 - 📜 **Honor Roll / Dean's List** 2023–2026 (GPA 93.4/100)
