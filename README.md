@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ahmad Hanafiah
 
-### Penetration Tester · Offensive Security & Cloud Security · Cybersecurity & Cloud Computing Student @ ASPU, Jordan
+### Penetration Tester · Offensive Security & Cloud Security · Cybersecurity & Cloud Computing Student @ ASU, Jordan
 
 Cybersecurity & Cloud Computing student (GPA 93.4/100, ranked **2nd in cohort**) on an accelerated 3.5-year track, with strong hands-on skills in **offensive security, adversarial AI, and cloud security**. Holder of the **eCPPTv3**, **eJPT**, **Cisco Ethical Hacker**, and **AZ-900** certifications. Ranked **Top 3 in Jordan on Hack The Box**. Currently seeking a challenging penetration testing internship.
 
@@ -54,7 +54,7 @@ Cybersecurity & Cloud Computing student (GPA 93.4/100, ranked **2nd in cohort**)
 
 ## 🏆 Honors & Achievements
 
-- 🥇 **Top 3 in Jordan** on Hack The Box
+- 🥇 **Top 2 in Jordan** on Hack The Box
 - 🥈 **Ranked 2nd in cohort** — Applied Science Private University
 - 🎖️ **Certificate of Excellence** — National Cyber Security Centre (2026)
 - 📜 **Honor Roll / Dean's List** 2023–2026 (GPA 93.4/100)
