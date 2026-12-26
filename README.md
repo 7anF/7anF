@@ -25,7 +25,7 @@ I’m a final-year **Cybersecurity & Cloud Computing** student at Applied Scienc
   <a href="https://7anf.github.io/vigilantface-presentation/"><img src="assets/card-vigilantface.svg" alt="VigilantFace. Graduation project, team of four. A face recognition system that attacks itself. A Red Agent creates fake and altered faces, a Blue Agent spots them, and a risk score accepts, rejects or redirects each attempt."></a>
   <a href="https://github.com/7anF/HTB-Writeups/blob/main/Windows/Checkpoint.md"><img src="assets/card-checkpoint.svg" alt="Checkpoint. Windows Server 2025, Active Directory. From one user account to Domain Admin: restoring a deleted account, a malicious VS Code extension, BadSuccessor (CVE-2025-53779) and memory forensics."></a>
   <a href="https://github.com/7anF/HTB-Writeups/blob/main/Linux/Paperwork.md"><img src="assets/card-paperwork.svg" alt="Paperwork. Linux. Command injection in a print service, a PJL directory traversal to read and write files, then a leaked file descriptor that gives up the admin credentials."></a>
-  <a href="https://github.com/7anF/HTB-Writeups"><img src="assets/card-writeups.svg" alt="All writeups. Seven retired Hack The Box machines. Full attack chains with the commands I used: Kerberos attacks, certificate abuse, SQL injection, password spraying and Linux privilege escalation."></a>
+  <a href="https://github.com/7anF/HTB-Writeups"><img src="assets/card-writeups.svg" alt="All writeups. Six retired Hack The Box machines. Full attack chains with the commands I used: Kerberos attacks, certificate abuse, SQL injection, password spraying and Linux privilege escalation."></a>
 </p>
 
 <h3 align="center">
